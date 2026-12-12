@@ -3,14 +3,3 @@
 .vscode/c_cpp_properties.json
 .vscode/launch.json
 .vscode/ipch
-
-# local / generated
-client_secret*.json
-.cache/
-.dummy/
-managed_components/
-__pycache__/
-*.generated.h
-lib/I18n/I18nKeys.h
-lib/I18n/I18nStrings.cpp
-lib/I18n/I18nStrings.h
